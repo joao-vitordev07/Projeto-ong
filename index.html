@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Patas Unidas: ONG de resgate, tratamento e adoção de cães e gatos abandonados.">
+  <title>Patas Unidas – ONG de Resgate Animal</title>
+  <link rel="icon" type="image/svg+xml" href="imagens/favicon.svg">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="pular" href="#conteudo">Ir para o conteúdo</a>
+  <header class="topo" id="topo">
+    <a class="logo" href="#inicio"><img src="imagens/logo.svg" alt="" width="36" height="36"> Patas Unidas</a>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav id="nav" class="nav" aria-label="Principal">
+      <a href="#inicio">Início</a>
+      <a href="#sobre">Sobre Nós</a>
+      <a href="#projetos">Nossos Projetos</a>
+      <a href="#doar">Como Doar</a>
+      <a href="#voluntario">Voluntariado</a>
+      <a href="#contato">Contato</a>
+      <button id="temaBtn" class="tema-btn" aria-label="Alternar tema">Tema escuro</button>
+    </nav>
+    <div class="progresso" id="progresso"></div>
+  </header>
+
+  <main id="conteudo">
+    <section class="hero" id="inicio">
+      <div class="hero-texto">
+        <h1>Todo animal merece um lar.</h1>
+        <p>Resgatamos, tratamos e adotamos cães e gatos abandonados. Com a sua ajuda, mais patas encontram uma família.</p>
+        <a class="btn" href="#doar">Quero ajudar</a>
+        <a class="btn sec" href="#projetos">Conheça os projetos</a>
+      </div>
+      <img class="hero-img" src="imagens/hero.svg" alt="Ilustração de um cachorro e um gato juntos" width="600" height="420">
+    </section>
+
+    <section class="secao" id="sobre">
+      <h2>Sobre Nós</h2>
+      <div class="duas-col">
+        <article>
+          <h3>Nossa causa</h3>
+          <p>Fundada em 2018 por um grupo de amigos, a Patas Unidas combate o abandono de animais. Resgatamos cães e gatos das ruas, cuidamos da saúde deles e buscamos famílias responsáveis para adotá-los.</p>
+          <h3>Missão e valores</h3>
+          <p>Nossa missão é dar a cada animal cuidado, respeito e uma nova chance. Trabalhamos com transparência, responsabilidade e muito carinho.</p>
+        </article>
+        <aside class="contadores" aria-label="Resultados da ONG">
+          <div><strong data-alvo="320">0</strong><span>animais resgatados</span></div>
+          <div><strong data-alvo="210">0</strong><span>adoções realizadas</span></div>
+          <div><strong data-alvo="45">0</strong><span>voluntários ativos</span></div>
+        </aside>
+      </div>
+      <h3 class="titulo-equipe">Nossa equipe</h3>
+      <div class="equipe">
+        <figure><img src="imagens/equipe/ana.svg" alt="Ana Souza, fundadora" width="240" height="240" loading="lazy"><figcaption><strong>Ana Souza</strong><br>Fundadora e presidente</figcaption></figure>
+        <figure><img src="imagens/equipe/carlos.svg" alt="Carlos Lima, veterinário" width="240" height="240" loading="lazy"><figcaption><strong>Carlos Lima</strong><br>Veterinário responsável</figcaption></figure>
+        <figure><img src="imagens/equipe/marina.svg" alt="Marina Alves, coordenadora de adoções" width="240" height="240" loading="lazy"><figcaption><strong>Marina Alves</strong><br>Coordenadora de adoções</figcaption></figure>
+      </div>
+    </section>
+
+    <section class="secao alt" id="projetos">
+      <h2>Nossos Projetos</h2>
+      <div class="cartoes">
+        <article class="projeto"><h3>Resgate Solidário</h3><p>Equipe de plantão para resgatar animais em situação de risco.</p></article>
+        <article class="projeto"><h3>Lar Temporário</h3><p>Voluntários abrigam animais em casa até a adoção.</p></article>
+        <article class="projeto"><h3>Saúde em Dia</h3><p>Vacinação, vermifugação e castração a preço social.</p></article>
+        <article class="projeto"><h3>Feira de Adoção</h3><p>Todo mês, animais prontos para encontrar uma família.</p></article>
+      </div>
+      <h3>Galeria de trabalhos</h3>
+      <div class="galeria">
+        <figure><img src="imagens/galeria/resgate.svg" alt="Cachorro resgatado em um gramado" width="400" height="300" loading="lazy"><figcaption>Resgate de rua</figcaption></figure>
+        <figure><img src="imagens/galeria/adocao.svg" alt="Gato com um coração, simbolizando adoção" width="400" height="300" loading="lazy"><figcaption>Adoção realizada</figcaption></figure>
+        <figure><img src="imagens/galeria/vacinacao.svg" alt="Cachorro ao lado de uma seringa" width="400" height="300" loading="lazy"><figcaption>Mutirão de vacinação</figcaption></figure>
+        <figure><img src="imagens/galeria/saude.svg" alt="Gato com símbolo de saúde" width="400" height="300" loading="lazy"><figcaption>Atendimento veterinário</figcaption></figure>
+        <figure><img src="imagens/galeria/abrigo.svg" alt="Casa com uma pata desenhada, o abrigo da ONG" width="400" height="300" loading="lazy"><figcaption>Nosso abrigo</figcaption></figure>
+        <figure><img src="imagens/galeria/feira.svg" alt="Cachorro e gato na feira de adoção" width="400" height="300" loading="lazy"><figcaption>Feira de adoção</figcaption></figure>
+      </div>
+    </section>
+
+    <section class="secao" id="doar">
+      <h2>Como Doar</h2>
+      <ol class="passos">
+        <li><strong>Escolha o valor.</strong> Use a calculadora abaixo para ver o impacto.</li>
+        <li><strong>Faça o Pix.</strong> Chave: <code>doe@patasunidas.org</code> (CNPJ fictício).</li>
+        <li><strong>Doe itens.</strong> Aceitamos ração, cobertores e medicamentos no abrigo.</li>
+        <li><strong>Seja voluntário.</strong> Preencha o cadastro mais abaixo.</li>
+      </ol>
+      <h3>Calculadora de doação</h3>
+      <p>Digite um valor em reais. Veja o impacto e quanto seria em moeda internacional, com a cotação de agora.</p>
+      <form id="formDoacao" class="card" novalidate>
+        <label for="valor">Valor da doação (R$)</label>
+        <input type="number" id="valor" min="1" step="0.01" placeholder="Ex.: 50" required>
+        <label for="moeda">Converter para</label>
+        <select id="moeda">
+          <option value="USD">Dólar (USD)</option>
+          <option value="EUR">Euro (EUR)</option>
+        </select>
+        <button class="btn" type="submit">Calcular</button>
+      </form>
+      <div id="resultadoDoacao" class="resultado" aria-live="polite"></div>
+      <p class="cotacao" id="cotacaoInfo"></p>
+    </section>
+
+    <section class="secao alt" id="voluntario">
+      <h2>Seja um voluntário</h2>
+      <form id="formVoluntario" class="card" novalidate>
+        <label for="nome">Nome completo</label>
+        <input id="nome" name="nome" type="text" autocomplete="name">
+        <small class="erro" data-erro="nome"></small>
+        <label for="email">E-mail</label>
+        <input id="email" name="email" type="email" autocomplete="email">
+        <small class="erro" data-erro="email"></small>
+        <label for="senha">Senha (mínimo 8 caracteres, com letra e número)</label>
+        <input id="senha" name="senha" type="password" autocomplete="new-password">
+        <div class="forca"><span id="forcaBarra"></span></div>
+        <small class="erro" data-erro="senha"></small>
+        <label for="cep">CEP</label>
+        <input id="cep" name="cep" type="text" inputmode="numeric" placeholder="00000-000" maxlength="9">
+        <small class="erro" data-erro="cep"></small>
+        <label for="rua">Rua</label>
+        <input id="rua" name="rua" type="text">
+        <label for="bairro">Bairro</label>
+        <input id="bairro" name="bairro" type="text">
+        <label for="cidade">Cidade / UF</label>
+        <input id="cidade" name="cidade" type="text">
+        <button class="btn" type="submit">Enviar cadastro</button>
+      </form>
+      <div id="msgVoluntario" class="resultado" aria-live="polite"></div>
+    </section>
+
+    <section class="secao" id="contato">
+      <h2>Contato</h2>
+      <address>
+        <p><strong>Abrigo Patas Unidas</strong><br>Av. São João do Rio do Peixe, 00 – João Pessoa/PB</p>
+        <p>E-mail: <a href="mailto:contato@patasunidas.org">contato@patasunidas.org</a><br>
+        Telefone: (83) 99999-0000<br>Visitas: sáb. e dom., 9h às 16h</p>
+      </address>
+      <div id="mapaOng" role="application" aria-label="Mapa da ONG"></div>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <p>&copy; 2026 Patas Unidas – ONG fictícia, projeto acadêmico de Introdução à Computação.</p>
+  </footer>
+
+  <dialog id="lightbox" class="lightbox"><img alt=""><button id="fechaLb" aria-label="Fechar">Fechar</button></dialog>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/galeria.js"></script>
+  <script src="js/doacao.js"></script>
+  <script src="js/voluntario.js"></script>
+  <script src="js/mapa.js"></script>
+</body>
+</html>
